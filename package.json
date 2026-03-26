@@ -1,15 +1,11 @@
 {
-  "name": "@xapi/xapi-search",
+  "name": "xapi-search",
   "version": "0.1.0",
   "description": "xapi.to Web Search Provider for OpenClaw",
   "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "main": "index.ts",
   "exports": {
-    ".": {
-      "import": "./dist/index.js",
-      "types": "./dist/index.d.ts"
-    }
+    ".": "./index.ts"
   },
   "openclaw": {
     "extensions": [
@@ -23,7 +19,6 @@
     "src/providers/xapi-web-search-provider.ts",
     "src/tools/xapi-search-tool.ts",
     "skills",
-    "dist",
     "openclaw.plugin.json"
   ],
   "scripts": {

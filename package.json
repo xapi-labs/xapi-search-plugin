@@ -10,7 +10,10 @@
   "openclaw": {
     "extensions": [
       "./index.ts"
-    ]
+    ],
+    "compat": {
+      "pluginApi": "^1.2.0"
+    }
   },
   "files": [
     "index.ts",
